@@ -1,0 +1,55 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-rb38te8d\main.py", line 3, in <module>
+    s = input()
+EOFError: EOF when reading a line
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-lv3ytryw\main.py", line 3, in <module>
+    s = input()
+EOFError: EOF when reading a line
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-9kedhp4t\main.py", line 3, in <module>
+    s = input()
+EOFError: EOF when reading a line
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-qewwuvcq\main.py", line 3, in <module>
+    s = input()
+EOFError: EOF when reading a line
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-z15ieuhl\main.py", line 3, in <module>
+    s = input()
+EOFError: EOF when reading a line
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-2p9cnjxe\main.py", line 3, in <module>
+    s = input()
+EOFError: EOF when reading a line
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-27vayejs\main.py", line 3, in <module>
+    s = input()
+EOFError: EOF when reading a line
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-et4ffwnj\main.py", line 3, in <module>
+    s = input()
+EOFError: EOF when reading a line
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-8qk9q0xe\main.py", line 3, in <module>
+    s = input()
+EOFError: EOF when reading a line
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-vf_6aamd\main.py", line 3, in <module>
+    s = input()
+EOFError: EOF when reading a line
+=== #11 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-ip4ktwxg\main.py", line 3, in <module>
+    s = input()
+EOFError: EOF when reading a line

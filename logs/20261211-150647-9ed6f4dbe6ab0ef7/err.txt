@@ -1,0 +1,36 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-az8azzb4\main.py", line 8, in <module>
+    if a % 2 == 0:
+       ~~^~~
+TypeError: not all arguments converted during string formatting (required 0, got 1)
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-9emym6_d\main.py", line 8, in <module>
+    if a % 2 == 0:
+       ~~^~~
+TypeError: not all arguments converted during string formatting (required 0, got 1)
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-uw91nwzp\main.py", line 8, in <module>
+    if a % 2 == 0:
+       ~~^~~
+TypeError: not all arguments converted during string formatting (required 0, got 1)
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-ejabuzc_\main.py", line 8, in <module>
+    if a % 2 == 0:
+       ~~^~~
+TypeError: not all arguments converted during string formatting (required 0, got 1)
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-v_ox4d9c\main.py", line 8, in <module>
+    if a % 2 == 0:
+       ~~^~~
+TypeError: not all arguments converted during string formatting (required 0, got 1)
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-1i_7qgme\main.py", line 8, in <module>
+    if a % 2 == 0:
+       ~~^~~
+TypeError: not all arguments converted during string formatting (required 0, got 1)

@@ -1,0 +1,36 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-8h_z933x\main.py", line 18, in <module>
+    print(process_scores(data))
+          ~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-8h_z933x\main.py", line 13, in process_scores
+    return (tb, ds).replace("'", '"')
+           ^^^^^^^^^^^^^^^^
+AttributeError: 'tuple' object has no attribute 'replace'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-wtr8nck3\main.py", line 18, in <module>
+    print(process_scores(data))
+          ~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-wtr8nck3\main.py", line 13, in process_scores
+    return (tb, ds).replace("'", '"')
+           ^^^^^^^^^^^^^^^^
+AttributeError: 'tuple' object has no attribute 'replace'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-rt2mmm_d\main.py", line 18, in <module>
+    print(process_scores(data))
+          ~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-rt2mmm_d\main.py", line 13, in process_scores
+    return (tb, ds).replace("'", '"')
+           ^^^^^^^^^^^^^^^^
+AttributeError: 'tuple' object has no attribute 'replace'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-o94z_q5q\main.py", line 18, in <module>
+    print(process_scores(data))
+          ~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-o94z_q5q\main.py", line 13, in process_scores
+    return (tb, ds).replace("'", '"')
+           ^^^^^^^^^^^^^^^^
+AttributeError: 'tuple' object has no attribute 'replace'

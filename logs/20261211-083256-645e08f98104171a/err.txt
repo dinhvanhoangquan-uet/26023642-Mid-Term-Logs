@@ -1,0 +1,66 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-sv5smons\main.py", line 4, in <module>
+    print(min(s[i:i+3]))
+              ~^^^^^^^
+TypeError: 'map' object is not subscriptable
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-325kgfmp\main.py", line 4, in <module>
+    print(min(s[i:i+3]))
+              ~^^^^^^^
+TypeError: 'map' object is not subscriptable
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-yko8b9h1\main.py", line 4, in <module>
+    print(min(s[i:i+3]))
+              ~^^^^^^^
+TypeError: 'map' object is not subscriptable
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-z41dtg4t\main.py", line 4, in <module>
+    print(min(s[i:i+3]))
+              ~^^^^^^^
+TypeError: 'map' object is not subscriptable
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-_70d5day\main.py", line 4, in <module>
+    print(min(s[i:i+3]))
+              ~^^^^^^^
+TypeError: 'map' object is not subscriptable
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-5t1r9sw7\main.py", line 4, in <module>
+    print(min(s[i:i+3]))
+              ~^^^^^^^
+TypeError: 'map' object is not subscriptable
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-6o2xely_\main.py", line 4, in <module>
+    print(min(s[i:i+3]))
+              ~^^^^^^^
+TypeError: 'map' object is not subscriptable
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-7ks9rkiu\main.py", line 4, in <module>
+    print(min(s[i:i+3]))
+              ~^^^^^^^
+TypeError: 'map' object is not subscriptable
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-ytjsomdw\main.py", line 4, in <module>
+    print(min(s[i:i+3]))
+              ~^^^^^^^
+TypeError: 'map' object is not subscriptable
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-s7z1t01o\main.py", line 4, in <module>
+    print(min(s[i:i+3]))
+              ~^^^^^^^
+TypeError: 'map' object is not subscriptable
+=== #11 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-mckjpnyt\main.py", line 4, in <module>
+    print(min(s[i:i+3]))
+              ~^^^^^^^
+TypeError: 'map' object is not subscriptable

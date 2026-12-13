@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-6abxvz8p\main.py", line 13
+    return str((tb, ds)).replace("'", """)
+                                      ^
+SyntaxError: unterminated triple-quoted string literal (detected at line 18)
+=== #2 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-dumn4hxj\main.py", line 13
+    return str((tb, ds)).replace("'", """)
+                                      ^
+SyntaxError: unterminated triple-quoted string literal (detected at line 18)
+=== #3 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-afsie4qg\main.py", line 13
+    return str((tb, ds)).replace("'", """)
+                                      ^
+SyntaxError: unterminated triple-quoted string literal (detected at line 18)
+=== #4 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-hb1bj8a0\main.py", line 13
+    return str((tb, ds)).replace("'", """)
+                                      ^
+SyntaxError: unterminated triple-quoted string literal (detected at line 18)
+=== #5 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-2qje7pca\main.py", line 13
+    return str((tb, ds)).replace("'", """)
+                                      ^
+SyntaxError: unterminated triple-quoted string literal (detected at line 18)

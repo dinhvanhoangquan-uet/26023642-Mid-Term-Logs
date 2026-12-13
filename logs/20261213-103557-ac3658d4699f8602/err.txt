@@ -1,0 +1,6 @@
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-vvslt6o_\main.py", line 3, in <module>
+    k = len(a)%k
+        ~~~~~~^~
+ZeroDivisionError: division by zero

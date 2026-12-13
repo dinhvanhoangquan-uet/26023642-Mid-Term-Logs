@@ -1,0 +1,66 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-kia2d300\main.py", line 3, in <module>
+    s = input().split()
+        ~~~~~^^
+EOFError: EOF when reading a line
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-azyr0xeq\main.py", line 3, in <module>
+    s = input().split()
+        ~~~~~^^
+EOFError: EOF when reading a line
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-00gst_sm\main.py", line 3, in <module>
+    s = input().split()
+        ~~~~~^^
+EOFError: EOF when reading a line
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-qddn6sre\main.py", line 3, in <module>
+    s = input().split()
+        ~~~~~^^
+EOFError: EOF when reading a line
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-d_cgftdc\main.py", line 3, in <module>
+    s = input().split()
+        ~~~~~^^
+EOFError: EOF when reading a line
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-aed6_bv_\main.py", line 3, in <module>
+    s = input().split()
+        ~~~~~^^
+EOFError: EOF when reading a line
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-npt2j2ou\main.py", line 3, in <module>
+    s = input().split()
+        ~~~~~^^
+EOFError: EOF when reading a line
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-y_4c6row\main.py", line 3, in <module>
+    s = input().split()
+        ~~~~~^^
+EOFError: EOF when reading a line
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-l2zyb4il\main.py", line 3, in <module>
+    s = input().split()
+        ~~~~~^^
+EOFError: EOF when reading a line
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-nkv4hggn\main.py", line 3, in <module>
+    s = input().split()
+        ~~~~~^^
+EOFError: EOF when reading a line
+=== #11 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-50nijht5\main.py", line 3, in <module>
+    s = input().split()
+        ~~~~~^^
+EOFError: EOF when reading a line
