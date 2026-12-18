@@ -1,0 +1,12 @@
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-zs5lvv6n\main.py", line 12, in <module>
+    d.append(c)
+             ^
+NameError: name 'c' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-hxn591j9\main.py", line 12, in <module>
+    d.append(c)
+             ^
+NameError: name 'c' is not defined

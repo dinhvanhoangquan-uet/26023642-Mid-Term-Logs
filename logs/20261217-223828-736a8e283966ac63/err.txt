@@ -1,0 +1,24 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-kegs3i1m\main.py", line 11, in <module>
+    print(min(e))
+          ~~~^^^
+ValueError: min() iterable argument is empty
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-o64bpnfw\main.py", line 11, in <module>
+    print(min(e))
+          ~~~^^^
+ValueError: min() iterable argument is empty
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-d7ski2cs\main.py", line 11, in <module>
+    print(min(e))
+          ~~~^^^
+ValueError: min() iterable argument is empty
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-w_8i11my\main.py", line 11, in <module>
+    print(min(e))
+          ~~~^^^
+ValueError: min() iterable argument is empty

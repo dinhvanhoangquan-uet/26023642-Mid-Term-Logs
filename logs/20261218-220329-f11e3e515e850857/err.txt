@@ -1,0 +1,36 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-dun778un\main.py", line 9, in <module>
+    s[itm[j]] = (sorted(d)[-1])[j]
+                ~~~~~~~~~~~~~~~^^^
+TypeError: 'int' object is not subscriptable
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-q272wtt2\main.py", line 9, in <module>
+    s[itm[j]] = (sorted(d)[-1])[j]
+                ~~~~~~~~~~~~~~~^^^
+TypeError: 'int' object is not subscriptable
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-ejjovozy\main.py", line 9, in <module>
+    s[itm[j]] = (sorted(d)[-1])[j]
+                ~~~~~~~~~~~~~~~^^^
+TypeError: 'int' object is not subscriptable
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-sphx5jik\main.py", line 9, in <module>
+    s[itm[j]] = (sorted(d)[-1])[j]
+                ~~~~~~~~~~~~~~~^^^
+TypeError: 'int' object is not subscriptable
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-mrrauinh\main.py", line 9, in <module>
+    s[itm[j]] = (sorted(d)[-1])[j]
+                ~~~~~~~~~~~~~~~^^^
+TypeError: 'int' object is not subscriptable
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-nycu9s97\main.py", line 9, in <module>
+    s[itm[j]] = (sorted(d)[-1])[j]
+                ~~~~~~~~~~~~~~~^^^
+TypeError: 'int' object is not subscriptable

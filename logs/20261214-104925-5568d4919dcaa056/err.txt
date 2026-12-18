@@ -1,0 +1,20 @@
+=== #1 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-aajeiyn2\main.py", line 7
+    arr = list(map(int, input().split()))
+IndentationError: expected an indented block after 'if' statement on line 4
+=== #2 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-ywadf413\main.py", line 7
+    arr = list(map(int, input().split()))
+IndentationError: expected an indented block after 'if' statement on line 4
+=== #3 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-ybdkni9l\main.py", line 7
+    arr = list(map(int, input().split()))
+IndentationError: expected an indented block after 'if' statement on line 4
+=== #4 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-jd1x1tmp\main.py", line 7
+    arr = list(map(int, input().split()))
+IndentationError: expected an indented block after 'if' statement on line 4
+=== #5 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-czatcnuj\main.py", line 7
+    arr = list(map(int, input().split()))
+IndentationError: expected an indented block after 'if' statement on line 4

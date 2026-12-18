@@ -1,0 +1,20 @@
+=== #1 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-m5fssb5t\main.py", line 3
+    if x.isdigit() == True:
+IndentationError: expected an indented block after 'if' statement on line 3
+=== #2 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-50jes3t8\main.py", line 3
+    if x.isdigit() == True:
+IndentationError: expected an indented block after 'if' statement on line 3
+=== #3 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-jox3jgso\main.py", line 3
+    if x.isdigit() == True:
+IndentationError: expected an indented block after 'if' statement on line 3
+=== #4 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-bjggw_7p\main.py", line 3
+    if x.isdigit() == True:
+IndentationError: expected an indented block after 'if' statement on line 3
+=== #5 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-aeeznk2a\main.py", line 3
+    if x.isdigit() == True:
+IndentationError: expected an indented block after 'if' statement on line 3

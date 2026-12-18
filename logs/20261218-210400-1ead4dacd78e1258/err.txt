@@ -1,0 +1,12 @@
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-6plnf2tg\main.py", line 7, in <module>
+    print(socantim)
+          ^^^^^^^^
+NameError: name 'socantim' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-lag000y3\main.py", line 7, in <module>
+    print(socantim)
+          ^^^^^^^^
+NameError: name 'socantim' is not defined

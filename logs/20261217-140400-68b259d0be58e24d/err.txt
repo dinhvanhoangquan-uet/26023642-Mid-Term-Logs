@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-jd5fm4lc\main.py", line 1, in <module>
+    nums = eval(int(input()))
+                ~~~^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '[3, 3, 9, 9, 5]'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-nn98chj0\main.py", line 1, in <module>
+    nums = eval(int(input()))
+                ~~~^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '[1, 2, 3]'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-0oijnvqf\main.py", line 1, in <module>
+    nums = eval(int(input()))
+                ~~~^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '[10, 20, 30]'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-vky2fsb1\main.py", line 1, in <module>
+    nums = eval(int(input()))
+                ~~~^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '[7, 11, 14, 2, 8, 4]'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-an07zic_\main.py", line 1, in <module>
+    nums = eval(int(input()))
+                ~~~^^^^^^^^^
+ValueError: invalid literal for int() with base 10: '[1, 5, 9, 13, 17]'

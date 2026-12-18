@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-y3c0prty\main.py", line 16
+    rerturn arr
+            ^^^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-bn_my6e_\main.py", line 16
+    rerturn arr
+            ^^^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-08qm4d93\main.py", line 16
+    rerturn arr
+            ^^^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-awbg357h\main.py", line 16
+    rerturn arr
+            ^^^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-jf19u_kn\main.py", line 16
+    rerturn arr
+            ^^^
+SyntaxError: invalid syntax

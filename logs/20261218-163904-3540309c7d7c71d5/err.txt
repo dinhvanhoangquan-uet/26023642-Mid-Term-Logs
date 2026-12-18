@@ -1,0 +1,50 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-wa4bvs6s\main.py", line 9, in <module>
+    a = sorted(d, reversed)
+TypeError: sorted expected 1 argument, got 2
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-07r709g_\main.py", line 9, in <module>
+    a = sorted(d, reversed)
+TypeError: sorted expected 1 argument, got 2
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-vf629wu5\main.py", line 9, in <module>
+    a = sorted(d, reversed)
+TypeError: sorted expected 1 argument, got 2
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-1md5p4aw\main.py", line 9, in <module>
+    a = sorted(d, reversed)
+TypeError: sorted expected 1 argument, got 2
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-h5whzmfn\main.py", line 9, in <module>
+    a = sorted(d, reversed)
+TypeError: sorted expected 1 argument, got 2
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-9cma5c6m\main.py", line 9, in <module>
+    a = sorted(d, reversed)
+TypeError: sorted expected 1 argument, got 2
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-vwy64dn_\main.py", line 9, in <module>
+    a = sorted(d, reversed)
+TypeError: sorted expected 1 argument, got 2
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-7r2fd6j0\main.py", line 9, in <module>
+    a = sorted(d, reversed)
+TypeError: sorted expected 1 argument, got 2
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-enj6t8en\main.py", line 9, in <module>
+    a = sorted(d, reversed)
+TypeError: sorted expected 1 argument, got 2
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-y2pkrfbm\main.py", line 9, in <module>
+    a = sorted(d, reversed)
+TypeError: sorted expected 1 argument, got 2

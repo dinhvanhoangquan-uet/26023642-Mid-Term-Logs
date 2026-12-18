@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-zj4yyt6s\main.py", line 2, in <module>
+    print(sorted(ds, reversed))
+          ~~~~~~^^^^^^^^^^^^^^
+TypeError: sorted expected 1 argument, got 2
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-mjitan9p\main.py", line 2, in <module>
+    print(sorted(ds, reversed))
+          ~~~~~~^^^^^^^^^^^^^^
+TypeError: sorted expected 1 argument, got 2
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-r3xqdk7k\main.py", line 2, in <module>
+    print(sorted(ds, reversed))
+          ~~~~~~^^^^^^^^^^^^^^
+TypeError: sorted expected 1 argument, got 2
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-offp3cdc\main.py", line 2, in <module>
+    print(sorted(ds, reversed))
+          ~~~~~~^^^^^^^^^^^^^^
+TypeError: sorted expected 1 argument, got 2
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-7cseh4de\main.py", line 2, in <module>
+    print(sorted(ds, reversed))
+          ~~~~~~^^^^^^^^^^^^^^
+TypeError: sorted expected 1 argument, got 2

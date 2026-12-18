@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-oxqx7d_u\main.py", line 2
+    print(min(n)
+         ^
+SyntaxError: '(' was never closed
+=== #2 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-zv3wwdt5\main.py", line 2
+    print(min(n)
+         ^
+SyntaxError: '(' was never closed
+=== #3 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-9_vmc4st\main.py", line 2
+    print(min(n)
+         ^
+SyntaxError: '(' was never closed
+=== #4 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-lcr8l6sl\main.py", line 2
+    print(min(n)
+         ^
+SyntaxError: '(' was never closed
+=== #5 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-wg8rsqb2\main.py", line 2
+    print(min(n)
+         ^
+SyntaxError: '(' was never closed

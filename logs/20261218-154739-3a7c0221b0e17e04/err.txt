@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-qeawpjrb\main.py", line 9
+    elif len(d) > = 2 and ds[j] >= d[-2]:
+                  ^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-ndsklsqv\main.py", line 9
+    elif len(d) > = 2 and ds[j] >= d[-2]:
+                  ^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-n1vcvgry\main.py", line 9
+    elif len(d) > = 2 and ds[j] >= d[-2]:
+                  ^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-_ctm9md3\main.py", line 9
+    elif len(d) > = 2 and ds[j] >= d[-2]:
+                  ^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-zjo5z9xe\main.py", line 9
+    elif len(d) > = 2 and ds[j] >= d[-2]:
+                  ^
+SyntaxError: invalid syntax

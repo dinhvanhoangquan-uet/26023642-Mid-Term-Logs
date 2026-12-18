@@ -1,0 +1,12 @@
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-sgzplgb4\main.py", line 8, in <module>
+    d.append(dem)
+             ^^^
+NameError: name 'dem' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-vyx58jbu\main.py", line 8, in <module>
+    d.append(dem)
+             ^^^
+NameError: name 'dem' is not defined

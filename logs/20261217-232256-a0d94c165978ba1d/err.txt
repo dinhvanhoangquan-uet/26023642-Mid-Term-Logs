@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-wvnfdb_4\main.py", line 6
+    if abs(s[j]-s[i]) == 1 or s[i] = s[j]:
+                                   ^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-2fa8xvm3\main.py", line 6
+    if abs(s[j]-s[i]) == 1 or s[i] = s[j]:
+                                   ^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-cqu02hxw\main.py", line 6
+    if abs(s[j]-s[i]) == 1 or s[i] = s[j]:
+                                   ^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-unohufzo\main.py", line 6
+    if abs(s[j]-s[i]) == 1 or s[i] = s[j]:
+                                   ^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-x2yitb6n\main.py", line 6
+    if abs(s[j]-s[i]) == 1 or s[i] = s[j]:
+                                   ^
+SyntaxError: invalid syntax

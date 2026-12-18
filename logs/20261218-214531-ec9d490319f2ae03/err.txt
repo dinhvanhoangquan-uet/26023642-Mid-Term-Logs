@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-pl4s3fgr\main.py", line 15
+    tb sum(d)/ len(d)
+       ^^^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-u7dphcmu\main.py", line 15
+    tb sum(d)/ len(d)
+       ^^^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-jmo2x2dd\main.py", line 15
+    tb sum(d)/ len(d)
+       ^^^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-ark0sul5\main.py", line 15
+    tb sum(d)/ len(d)
+       ^^^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-i4dytqw1\main.py", line 15
+    tb sum(d)/ len(d)
+       ^^^
+SyntaxError: invalid syntax

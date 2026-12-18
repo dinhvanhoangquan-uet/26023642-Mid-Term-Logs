@@ -1,0 +1,6 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-i06majwn\main.py", line 8, in <module>
+    name2 = d[nemo+1]
+            ~^^^^^^^^
+IndexError: list index out of range
