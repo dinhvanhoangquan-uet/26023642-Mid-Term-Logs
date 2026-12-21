@@ -1,0 +1,50 @@
+=== #1 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-xsl45_rq\main.py", line 6
+    print(a:b)
+           ^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-kebjtb1g\main.py", line 6
+    print(a:b)
+           ^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-7j23iln4\main.py", line 6
+    print(a:b)
+           ^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-j_zxd0xi\main.py", line 6
+    print(a:b)
+           ^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-xdkh5kxj\main.py", line 6
+    print(a:b)
+           ^
+SyntaxError: invalid syntax
+=== #6 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-vtaldwkq\main.py", line 6
+    print(a:b)
+           ^
+SyntaxError: invalid syntax
+=== #7 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-tm39jnoz\main.py", line 6
+    print(a:b)
+           ^
+SyntaxError: invalid syntax
+=== #8 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-e7bshrty\main.py", line 6
+    print(a:b)
+           ^
+SyntaxError: invalid syntax
+=== #9 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-x43kvm_w\main.py", line 6
+    print(a:b)
+           ^
+SyntaxError: invalid syntax
+=== #10 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-9g84mvt6\main.py", line 6
+    print(a:b)
+           ^
+SyntaxError: invalid syntax

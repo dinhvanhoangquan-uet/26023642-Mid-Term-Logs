@@ -1,0 +1,60 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-hq65ty3g\main.py", line 11, in <module>
+    print(d[1])
+          ~^^^
+KeyError: 1
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-e05w1g53\main.py", line 11, in <module>
+    print(d[1])
+          ~^^^
+KeyError: 1
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-5nbk71lu\main.py", line 11, in <module>
+    print(d[1])
+          ~^^^
+KeyError: 1
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-6ta7mx9e\main.py", line 11, in <module>
+    print(d[1])
+          ~^^^
+KeyError: 1
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-cr9h0ymw\main.py", line 11, in <module>
+    print(d[1])
+          ~^^^
+KeyError: 1
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-tj7x97g3\main.py", line 11, in <module>
+    print(d[1])
+          ~^^^
+KeyError: 1
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-e05_6m5o\main.py", line 11, in <module>
+    print(d[1])
+          ~^^^
+KeyError: 1
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-7j0yyi82\main.py", line 11, in <module>
+    print(d[1])
+          ~^^^
+KeyError: 1
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-ad8e408h\main.py", line 11, in <module>
+    print(d[1])
+          ~^^^
+KeyError: 1
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-n2jtbedl\main.py", line 11, in <module>
+    print(d[1])
+          ~^^^
+KeyError: 1

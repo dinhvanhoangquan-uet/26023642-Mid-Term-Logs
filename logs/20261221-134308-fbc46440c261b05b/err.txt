@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-waznpbta\main.py", line 2
+    f = (9/5)*a + 32)
+                    ^
+SyntaxError: unmatched ')'
+=== #2 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-pb7hwdmf\main.py", line 2
+    f = (9/5)*a + 32)
+                    ^
+SyntaxError: unmatched ')'
+=== #3 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-j9236tsz\main.py", line 2
+    f = (9/5)*a + 32)
+                    ^
+SyntaxError: unmatched ')'
+=== #4 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-15m6rdnx\main.py", line 2
+    f = (9/5)*a + 32)
+                    ^
+SyntaxError: unmatched ')'
+=== #5 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-7bhbk8ag\main.py", line 2
+    f = (9/5)*a + 32)
+                    ^
+SyntaxError: unmatched ')'

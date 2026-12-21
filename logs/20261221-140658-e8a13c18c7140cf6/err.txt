@@ -1,0 +1,60 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-8_23ro5s\main.py", line 5, in <module>
+    d.sort()
+    ^^^^^^
+AttributeError: 'dict' object has no attribute 'sort'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-l28ub4ku\main.py", line 5, in <module>
+    d.sort()
+    ^^^^^^
+AttributeError: 'dict' object has no attribute 'sort'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-j5z93aav\main.py", line 5, in <module>
+    d.sort()
+    ^^^^^^
+AttributeError: 'dict' object has no attribute 'sort'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-ohvbzb4i\main.py", line 5, in <module>
+    d.sort()
+    ^^^^^^
+AttributeError: 'dict' object has no attribute 'sort'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-_4w_4v77\main.py", line 5, in <module>
+    d.sort()
+    ^^^^^^
+AttributeError: 'dict' object has no attribute 'sort'
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-sspuelkz\main.py", line 5, in <module>
+    d.sort()
+    ^^^^^^
+AttributeError: 'dict' object has no attribute 'sort'
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-e5i2iifo\main.py", line 5, in <module>
+    d.sort()
+    ^^^^^^
+AttributeError: 'dict' object has no attribute 'sort'
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-tyvmg93p\main.py", line 5, in <module>
+    d.sort()
+    ^^^^^^
+AttributeError: 'dict' object has no attribute 'sort'
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-plxtyzmj\main.py", line 5, in <module>
+    d.sort()
+    ^^^^^^
+AttributeError: 'dict' object has no attribute 'sort'
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-r9_yt164\main.py", line 5, in <module>
+    d.sort()
+    ^^^^^^
+AttributeError: 'dict' object has no attribute 'sort'

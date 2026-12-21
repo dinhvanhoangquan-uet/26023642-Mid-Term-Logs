@@ -1,0 +1,60 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-oxqxch__\main.py", line 7, in <module>
+    if d[m] > d[n] or ord(m) > ord(n):
+                      ~~~^^^
+TypeError: ord() expected a character, but string of length 3 found
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-mx8sylrs\main.py", line 7, in <module>
+    if d[m] > d[n] or ord(m) > ord(n):
+                               ~~~^^^
+TypeError: ord() expected a character, but string of length 4 found
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-y5g7hdp7\main.py", line 7, in <module>
+    if d[m] > d[n] or ord(m) > ord(n):
+                      ~~~^^^
+TypeError: ord() expected a character, but string of length 3 found
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-gksyvk97\main.py", line 7, in <module>
+    if d[m] > d[n] or ord(m) > ord(n):
+                      ~~~^^^
+TypeError: ord() expected a character, but string of length 3 found
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-jh7zlur9\main.py", line 7, in <module>
+    if d[m] > d[n] or ord(m) > ord(n):
+                      ~~~^^^
+TypeError: ord() expected a character, but string of length 4 found
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-tumx7_yo\main.py", line 7, in <module>
+    if d[m] > d[n] or ord(m) > ord(n):
+                      ~~~^^^
+TypeError: ord() expected a character, but string of length 4 found
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-jlg_xwr9\main.py", line 7, in <module>
+    if d[m] > d[n] or ord(m) > ord(n):
+                               ~~~^^^
+TypeError: ord() expected a character, but string of length 2 found
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-nedczpbu\main.py", line 7, in <module>
+    if d[m] > d[n] or ord(m) > ord(n):
+                      ~~~^^^
+TypeError: ord() expected a character, but string of length 4 found
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-_qn5_ahp\main.py", line 7, in <module>
+    if d[m] > d[n] or ord(m) > ord(n):
+                      ~~~^^^
+TypeError: ord() expected a character, but string of length 5 found
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-l1_cfdqr\main.py", line 7, in <module>
+    if d[m] > d[n] or ord(m) > ord(n):
+                      ~~~^^^
+TypeError: ord() expected a character, but string of length 30 found

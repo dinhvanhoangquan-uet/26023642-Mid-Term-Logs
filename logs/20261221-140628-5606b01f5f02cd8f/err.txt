@@ -1,0 +1,50 @@
+=== #1 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-mpcqy7tr\main.py", line 6
+    print(f"a{:}b")
+              ^
+SyntaxError: f-string: valid expression required before ':'
+=== #2 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-1z1keagj\main.py", line 6
+    print(f"a{:}b")
+              ^
+SyntaxError: f-string: valid expression required before ':'
+=== #3 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-i9ionn14\main.py", line 6
+    print(f"a{:}b")
+              ^
+SyntaxError: f-string: valid expression required before ':'
+=== #4 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-t063zwa0\main.py", line 6
+    print(f"a{:}b")
+              ^
+SyntaxError: f-string: valid expression required before ':'
+=== #5 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-popfkgsm\main.py", line 6
+    print(f"a{:}b")
+              ^
+SyntaxError: f-string: valid expression required before ':'
+=== #6 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-z1cupljt\main.py", line 6
+    print(f"a{:}b")
+              ^
+SyntaxError: f-string: valid expression required before ':'
+=== #7 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-hx8zu3n8\main.py", line 6
+    print(f"a{:}b")
+              ^
+SyntaxError: f-string: valid expression required before ':'
+=== #8 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-i2npcjiw\main.py", line 6
+    print(f"a{:}b")
+              ^
+SyntaxError: f-string: valid expression required before ':'
+=== #9 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-96y4b0h1\main.py", line 6
+    print(f"a{:}b")
+              ^
+SyntaxError: f-string: valid expression required before ':'
+=== #10 ===
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-gu81uj7w\main.py", line 6
+    print(f"a{:}b")
+              ^
+SyntaxError: f-string: valid expression required before ':'

@@ -1,0 +1,36 @@
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-szq54oaw\main.py", line 1, in <module>
+    x0, y0 = map(int, input().split())
+    ^^^^^^
+ValueError: invalid literal for int() with base 10: '0.5'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-ntu6875r\main.py", line 1, in <module>
+    x0, y0 = map(int, input().split())
+    ^^^^^^
+ValueError: invalid literal for int() with base 10: '1.5'
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-k9m7v1dt\main.py", line 1, in <module>
+    x0, y0 = map(int, input().split())
+    ^^^^^^
+ValueError: invalid literal for int() with base 10: '1.5'
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-hcw7vpu2\main.py", line 3, in <module>
+    x1, y1 = map(int, input().split())
+    ^^^^^^
+ValueError: invalid literal for int() with base 10: '0.6'
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-i_143elw\main.py", line 1, in <module>
+    x0, y0 = map(int, input().split())
+    ^^^^^^
+ValueError: invalid literal for int() with base 10: '-3.5'
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\AppData\Local\Temp\py-run-7gj7byhp\main.py", line 1, in <module>
+    x0, y0 = map(int, input().split())
+    ^^^^^^
+ValueError: invalid literal for int() with base 10: '1.5'
