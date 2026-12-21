@@ -1,3 +1,0 @@
-s = tuple(input().split())
-print(s[0], s[-1], s[::-1])
-  

@@ -1,4 +1,0 @@
-=== #6 ===
-Process killed due to timeout
-=== #7 ===
-Process killed due to timeout

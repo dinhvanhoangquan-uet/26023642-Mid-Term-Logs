@@ -1,1 +1,0 @@
-s = list(input().split())
